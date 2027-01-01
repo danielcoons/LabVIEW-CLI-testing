@@ -10,9 +10,9 @@
   "worker_layer": "repo-vipc-layer",
   "copied_from_base": false,
   "image_ref": "ghcr.io/danielcoons/labview-cli-testing-labview:win-d178c511ea94",
-  "build_date": "2026-12-01T23:33:53Z",
+  "build_date": "2027-01-01T13:33:30Z",
   "git_sha": "96733c6b7028eb1619f3074932af23aa669ea1c7",
-  "run_url": "https://github.com/danielcoons/LabVIEW-CLI-testing/actions/runs/46759247179",
+  "run_url": "https://github.com/danielcoons/LabVIEW-CLI-testing/actions/runs/53138108075",
   "vipc": [
     {
       "file": "antidoc.vipc",
